@@ -77,6 +77,10 @@ aside h1{font-size:1.7rem;padding:0 10px}
 aside .lead{font-size:.92rem;font-weight:400;color:var(--sub);padding:0 10px;margin:4px 0 16px}
 nav a{display:block;padding:5px 10px;margin-bottom:2px;border-radius:6px;color:var(--ink);text-decoration:none}
 nav a:hover{background:var(--tint)}
+.get{display:flex;flex-wrap:wrap;gap:6px;padding:6px 10px 0}
+nav .get a{margin:0;padding:4px 10px;border:1px solid var(--main);background:#fff;color:var(--main);font-size:.84rem;font-weight:700;line-height:1.4;white-space:nowrap}
+nav .get a:hover{background:var(--tint)}
+.get+.chap{margin-top:14px}
 nav a[aria-current]{background:var(--main);color:#fff;font-weight:700}
 main{margin-left:260px;padding:28px 36px 40px}
 main>section,.move{max-width:900px;margin-left:auto;margin-right:auto}
@@ -92,6 +96,8 @@ html:not(.js) .move{display:none}
 @media(max-width:900px){aside{width:200px;padding:20px 8px}nav a{padding:7px 8px;font-size:.94rem}main{margin-left:200px;padding:20px 18px 32px}}
 @media(max-width:560px){html{scroll-padding-top:104px}aside{position:sticky;bottom:auto;width:auto;z-index:1;padding:10px 12px;border-right:0;border-bottom:1px solid var(--line)}aside h1{font-size:1.25rem;padding:0 4px}aside .lead{display:none}nav{display:flex;gap:4px;overflow-x:auto;margin-top:6px}nav a{flex:none;padding:6px 10px;margin:0}.chap{flex:none;padding:6px 4px;margin:0!important;border:0;white-space:nowrap}main{margin-left:0;padding:18px 14px 32px}}
 @media(max-width:600px){h1{font-size:1.8rem}h2{font-size:1.3rem}.in{padding-left:10px}ol{padding-left:22px}th,td{padding:6px 9px}.story th{width:5.6rem;white-space:normal}.who th{width:6.6rem;white-space:normal}}
+@media(max-width:560px){.get{position:absolute;top:9px;right:10px;flex-wrap:nowrap;gap:5px;padding:0}nav .get a{padding:5px 7px;font-size:.76rem}}
+@media print{.get{display:none}}
 </style>
 </head>
 <body>
@@ -108,6 +114,10 @@ html:not(.js) .move{display:none}
 <a href="#quality">6. 품질: 어떻게 높였나</a>
 <a href="#safe">7. 안전: 개인정보와 위험한 질문</a>
 <a href="#end">8. 마무리</a>
+<div class="get">
+<a href="https://project-onsaeng.streamlit.app" target="_blank" rel="noopener">실행 : PC 버전</a>
+<a href="https://limdaejin-agent.github.io/onlife-secretary-portfolio/onsaeng.apk" download="onsaeng.apk">다운로드 : 안드로이드용</a>
+</div>
 <p class="chap">Chapter 2. 기술과 예외 처리</p>
 <a href="#t-map">1. 기술 한눈에 보기</a>
 <a href="#t-graph">2. LangGraph: 비서들의 일 순서</a>
@@ -130,7 +140,6 @@ html:not(.js) .move{display:none}
 <div class="in">
 <p><b>생(生)에 항상 함께하는 비서</b>라는 뜻입니다. 어린아이부터 어르신까지 누구나 늘 곁에서 도움을 받을 수 있는, <b>나와 내 가족만을 위한 비서</b>입니다.</p>
 <p>정책과 신청 방법, 자산 관리와 재테크, 계약서 분석, 유행과 여행 정보까지 알려 주는 똑똑하고 유능한 비서입니다.</p>
-<a class="go" href="https://project-onsaeng.streamlit.app">온생비서 써 보기</a>
 </div>
 <h3>2) 제작 배경</h3>
 <div class="in"><p>여기저기 흩어진 정책 정보를 <b>우리 가족에게 맞춰</b> 받고 싶다는 생각에서 시작했습니다. 여기에 자산, 문서, 문화까지 더해 가족에게 필요한 문제를 한곳에서 푸는 통합 비서로 넓혔습니다.</p></div>
@@ -733,7 +742,7 @@ html:not(.js) .move{display:none}
 <div class="scroll"><table class="story">
 <tr><th scope="row">정책 답 시험하기</th><td>정책 답이 얼마나 맞는지 시험 문제로 재는 일이 남았습니다. 문제를 직접 확인하고 점수를 재서, 틀린 곳을 고칠 계획입니다</td></tr>
 <tr><th scope="row">여럿이 함께 쓰기</th><td>많은 사람이 한꺼번에 물어봐도 느려지지 않는지 확인할 계획입니다</td></tr>
-<tr><th scope="row">휴대폰 앱</th><td>인터넷 주소로 여는 것에서 나아가, 휴대폰 앱으로도 만들고 싶습니다</td></tr>
+<tr><th scope="row">휴대폰 앱</th><td>안드로이드용 앱을 만들었습니다. 여러 휴대폰에서 써 보며 불편한 점을 고칠 계획입니다</td></tr>
 </table></div>
 </div>
 <div class="in"><a class="go" href="https://project-onsaeng.streamlit.app">온생비서 써 보기</a>
@@ -890,7 +899,7 @@ html:not(.js) .move{display:none}
 <script>
 document.documentElement.classList.add("js");
 (function(){
-  var links=[].slice.call(document.querySelectorAll("aside nav a")),ids=links.map(function(a){return a.hash.slice(1)});
+  var links=[].slice.call(document.querySelectorAll('aside nav a[href^="#"]')),ids=links.map(function(a){return a.hash.slice(1)});
   var prev=document.getElementById("prev"),next=document.getElementById("next");
   function set(a,i,left){a.style.visibility=links[i]?"visible":"hidden";if(links[i]){a.href=links[i].hash;a.textContent=left?"← "+links[i].textContent:links[i].textContent+" →"}}
   function show(){
