@@ -1759,7 +1759,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><b>(5) 맞춤 정책: 정책 변경 내용</b><br><a href="images/pc-3-05.webp"><img src="images/pc-3-05.webp" alt="브라우저 화면: 맞춤 정책: 정책 변경 내용" width="100%"></a><br><sub>· 저장해 둔 정책 문서와 오늘 문서를 비교해 바뀐 곳을 찾습니다</sub></td>
-<td width="50%" valign="top"><b>(6) 생활 정보·민원 안내</b><br><a href="images/pc-3-06.webp"><img src="images/pc-3-06.webp" alt="브라우저 화면: 생활 정보·민원 안내" width="100%"></a><br><sub>· 예시 질문은 '혼인신고에 필요한 서류가 뭐야?'입니다<br>· 신고 기한, 수수료, 온라인 신청 여부를 한눈에 보여 줍니다<br>· 절차와 필요한 서류를 순서대로 안내합니다</sub></td>
+<td width="50%" valign="top"><b>(6) 생활 정보·민원 답변</b><br><a href="images/pc-3-06.webp"><img src="images/pc-3-06.webp" alt="브라우저 화면: 생활 정보·민원 안내" width="100%"></a><br><sub>· 목차에서 고르지 않고, 같은 질문창에 물으면 이 모양으로 답합니다<br>· 예시 질문은 '혼인신고에 필요한 서류가 뭐야?'입니다<br>· 신고 기한, 수수료, 온라인 신청 여부를 한눈에 보여 줍니다<br>· 절차와 필요한 서류를 순서대로 안내합니다</sub></td>
 </tr>
 </table>
 
@@ -1926,7 +1926,7 @@
 </tr>
 <tr>
 <td width="25%" valign="top"><b>(5) 정책 변경 내용</b><br><a href="images/app-3-05.webp"><img src="images/app-3-05.webp" alt="안드로이드 화면: 정책 변경 내용" width="100%"></a><br><sub>바뀐 정책을 찾습니다</sub></td>
-<td width="25%" valign="top"><b>(6) 생활 정보·민원</b><br><a href="images/app-3-06.webp"><img src="images/app-3-06.webp" alt="안드로이드 화면: 생활 정보·민원" width="100%"></a><br><sub>필요한 서류를 먼저 알려 줍니다</sub></td>
+<td width="25%" valign="top"><b>(6) 생활 정보·민원 답변</b><br><a href="images/app-3-06.webp"><img src="images/app-3-06.webp" alt="안드로이드 화면: 생활 정보·민원" width="100%"></a><br><sub>질문창에 물으면 필요한 서류를 먼저 알려 줍니다</sub></td>
 <td width="25%" valign="top"><b>(7) 생활 정보 아래쪽</b><br><a href="images/app-3-07.webp"><img src="images/app-3-07.webp" alt="안드로이드 화면: 생활 정보 아래쪽" width="100%"></a><br><sub>절차와 서류를 순서대로 봅니다</sub></td>
 <td width="25%"></td>
 </tr>
