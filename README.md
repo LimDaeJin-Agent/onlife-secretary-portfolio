@@ -2033,7 +2033,7 @@
 </tr>
 <tr>
 <td width="25%" valign="top"><b>(5) 나이 제한 안내</b><br><a href="images/app-7-05.webp"><img src="images/app-7-05.webp" alt="안드로이드 화면: 나이 제한 안내" width="100%"></a><br><sub>나이를 모르면 답을 제한합니다</sub></td>
-<td width="25%" valign="top"><b>(6) 닫기 확인</b><br><a href="images/app-7-06.webp"><img src="images/app-7-06.webp" alt="안드로이드 화면: 닫기 확인" width="100%"></a><br><sub>뒤로 가기를 누르면 한 번 물어봅니다</sub></td>
+<td width="25%" valign="top"><b>(6) 닫기 확인</b><br><a href="images/app-7-06.webp"><img src="images/app-7-06.webp" alt="안드로이드 화면: 닫기 확인" width="100%"></a><br><sub>뒤로 가기를 누르면 열린 메뉴가 먼저 닫히고, 한 번 더 누르면 닫을지 물어봅니다</sub></td>
 <td width="25%" valign="top"><b>(7) 인터넷 끊김</b><br><a href="images/app-7-07.webp"><img src="images/app-7-07.webp" alt="안드로이드 화면: 인터넷 끊김" width="100%"></a><br><sub>연결을 확인하라고 알려 줍니다</sub></td>
 <td width="25%"></td>
 </tr>
