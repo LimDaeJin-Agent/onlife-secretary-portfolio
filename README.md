@@ -1716,7 +1716,7 @@
 <td width="50%" valign="top"><b>(2) 회원가입</b><br><a href="images/pc-1-02.webp"><img src="images/pc-1-02.webp" alt="브라우저 화면: 회원가입" width="100%"></a><br><sub>· 이메일로 인증번호를 받아 본인임을 확인합니다<br>· 이메일은 아이디나 비밀번호를 잊었을 때도 씁니다</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>(3) 홈</b><br><a href="images/pc-1-03.webp"><img src="images/pc-1-03.webp" alt="브라우저 화면: 홈" width="100%"></a><br><sub>· 가운데 질문창에 궁금한 것을 바로 적습니다<br>· 영수증이나 문서를 첨부하고 '파일 스캔'을 누르면 알맞은 비서에게 나눠 맡깁니다<br>· 아래에서 비서마다 최근에 물어본 내용을 다시 봅니다<br>· 왼쪽 메뉴와 위쪽 질문창은 모든 화면에 똑같이 있습니다</sub></td>
+<td width="50%" valign="top"><b>(3) 홈</b><br><a href="images/pc-1-03.webp"><img src="images/pc-1-03.webp" alt="브라우저 화면: 홈" width="100%"></a><br><sub>· 가운데 질문창에 궁금한 것을 바로 적습니다<br>· 영수증이나 문서를 첨부하고 '파일 스캔'을 누르면 알맞은 비서에게 나눠 맡깁니다<br>· 아래에서 비서마다 최근에 물어본 내용을 다시 봅니다<br>· 왼쪽 메뉴는 모든 화면에 똑같이 있고, 다른 화면에서는 위쪽 질문창으로 바로 물어봅니다</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
