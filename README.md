@@ -751,7 +751,8 @@
 <table>
 <tr><th align="left" width="150">한꺼번에 하기</th><td>여러 비서가 차례를 기다리지 않고 함께 찾습니다</td></tr>
 <tr><th align="left" width="150">잠깐 기억하기</th><td>방금 찾은 내용은 기억해 두었다가 다시 씁니다</td></tr>
-<tr><th align="left" width="150">한 줄로 알려 주기</th><td>찾는 동안 지금 하는 일을 한 줄로 알려 주고, 다음 일로 넘어가면 그 줄의 글만 바꿉니다</td></tr>
+<tr><th align="left" width="150">항목 먼저 보여 주기</th><td>담당 비서를 찾으면 그 비서의 화면으로 바로 넘어가 항목 이름부터 보여 주고, 지금 하는 일을 한 줄로 알려 줍니다</td></tr>
+<tr><th align="left" width="150">언제든 멈추기</th><td>질문을 잘못 적었으면 '정지하기'를 눌러 고친 뒤 다시 묻습니다</td></tr>
 </table>
 
 ### 3) 화면의 편리함
@@ -1595,7 +1596,7 @@
 <table>
 <tr><th align="left" width="150">동시 실행</th><td>비서 실행, 검증, 문장 정리, 공공 API 호출을 여러 개 한꺼번에 처리합니다</td></tr>
 <tr><th align="left" width="150">캐시(기억)</th><td>답은 그날 하루, 공공 API 결과는 24시간, 화면용 회원 정보는 60초 동안 기억합니다</td></tr>
-<tr><th align="left" width="150">진행 안내</th><td>질문 파악, 검색, 정리, 검토 가운데 지금 단계를 한 줄로 보여 줍니다</td></tr>
+<tr><th align="left" width="150">진행 안내</th><td>비서 찾기, 검색, 정리, 확인 가운데 지금 단계를 한 줄로 보여 줍니다. 답은 화면 뒤에서 찾기 때문에 그동안에도 '정지하기'를 누를 수 있습니다</td></tr>
 <tr><th align="left" width="150">빠른 모델</th><td>가벼운 일을 맡기고, 결과가 이상하면 기본 모델로 다시 합니다</td></tr>
 <tr><th align="left" width="150">중복 없애기</th><td>같은 질문의 AI 안전 검사는 한 번만 하고, 관리자만 쓰는 화면은 열 때만 불러옵니다</td></tr>
 </table>
@@ -1725,25 +1726,29 @@
 </details>
 
 <details>
-<summary><b>2) 메인 비서</b> (화면 8장)</summary>
+<summary><b>2) 메인 비서</b> (화면 9장)</summary>
 <br>
 
 <table>
 <tr>
 <td width="50%" valign="top"><b>(1) 질문 입력</b><br><a href="images/pc-2-01.webp"><img src="images/pc-2-01.webp" alt="브라우저 화면: 질문 입력" width="100%"></a><br><sub>· 어느 비서에게 물어야 할지 몰라도 여기에 적으면 됩니다</sub></td>
-<td width="50%" valign="top"><b>(2) 한 줄 진행 안내</b><br><a href="images/pc-2-02.webp"><img src="images/pc-2-02.webp" alt="브라우저 화면: 한 줄 진행 안내" width="100%"></a><br><sub>· 질문하면 '관련 자료를 검색중입니다'처럼 지금 하는 일을 한 줄로 알려 줍니다<br>· 다음 단계로 가면 같은 줄의 글만 바뀝니다</sub></td>
+<td width="50%" valign="top"><b>(2) 담당 비서 찾기와 정지하기</b><br><a href="images/pc-2-02.webp"><img src="images/pc-2-02.webp" alt="브라우저 화면: 담당 비서 찾기와 정지하기" width="100%"></a><br><sub>· 질문하면 그 화면에 그대로 머물며 담당 비서를 찾고 있다고 알려 줍니다<br>· '질문하기'가 '정지하기'로 바뀝니다. 질문을 잘못 적었으면 눌러서 고친 뒤 다시 묻습니다</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>(3) 실시간 사용 이력</b><br><a href="images/pc-2-03.webp"><img src="images/pc-2-03.webp" alt="브라우저 화면: 실시간 사용 이력" width="100%"></a><br><sub>· 지금 접속해서 물어본 내용만 모아 봅니다<br>· 로그아웃하거나 다시 켜면 모두 지워지고, 지난 기록은 '이력 관리'에서 봅니다</sub></td>
-<td width="50%" valign="top"><b>(4) 질문 대상 확인</b><br><a href="images/pc-2-04.webp"><img src="images/pc-2-04.webp" alt="브라우저 화면: 질문 대상 확인" width="100%"></a><br><sub>· 가족 가운데 누구에 관한 질문인지, 어떤 비서가 필요한지 보여 줍니다<br>· 예시 질문 '첫째 교육 지원금이랑 아이 적금 금리 높은 곳 같이 알려줘'는 정책·정보 비서와 자산 관리 비서를 함께 부릅니다</sub></td>
+<td width="50%" valign="top"><b>(3) 항목 먼저 보여 주기</b><br><a href="images/pc-2-03.webp"><img src="images/pc-2-03.webp" alt="브라우저 화면: 항목 먼저 보여 주기" width="100%"></a><br><sub>· 담당 비서를 찾으면 그 비서의 결과 화면으로 바로 넘어갑니다<br>· 항목 이름을 먼저 보여 주고, 아래에 '정책을 검색중입니다'처럼 지금 하는 일을 알려 줍니다<br>· 다 찾으면 나머지 내용이 채워집니다</sub></td>
+<td width="50%" valign="top"><b>(4) 실시간 사용 이력</b><br><a href="images/pc-2-04.webp"><img src="images/pc-2-04.webp" alt="브라우저 화면: 실시간 사용 이력" width="100%"></a><br><sub>· 지금 접속해서 물어본 내용만 모아 봅니다<br>· 로그아웃하거나 다시 켜면 모두 지워지고, 지난 기록은 '이력 관리'에서 봅니다</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>(5) 비서 분배와 검증</b><br><a href="images/pc-2-05.webp"><img src="images/pc-2-05.webp" alt="브라우저 화면: 비서 분배와 검증" width="100%"></a><br><sub>· 부른 비서의 답을 하나씩 검사한 결과입니다<br>· 문제가 있었는지, 답을 다시 만들었는지, 자동으로 몇 건을 고쳤는지 나옵니다</sub></td>
-<td width="50%" valign="top"><b>(6) 통합 답변</b><br><a href="images/pc-2-06.webp"><img src="images/pc-2-06.webp" alt="브라우저 화면: 통합 답변" width="100%"></a><br><sub>· 비서 두 명의 답을 한 화면에 모읍니다<br>· 중요한 내용은 색 상자에 짧게 정리하고 확인한 곳의 링크를 붙입니다<br>· '상세 내용 확인하기'를 누르면 자세한 답이 열립니다</sub></td>
+<td width="50%" valign="top"><b>(5) 질문 대상 확인</b><br><a href="images/pc-2-05.webp"><img src="images/pc-2-05.webp" alt="브라우저 화면: 질문 대상 확인" width="100%"></a><br><sub>· 가족 가운데 누구에 관한 질문인지, 어떤 비서가 필요한지 보여 줍니다<br>· 예시 질문 '첫째 교육 지원금이랑 아이 적금 금리 높은 곳 같이 알려줘'는 정책·정보 비서와 자산 관리 비서를 함께 부릅니다</sub></td>
+<td width="50%" valign="top"><b>(6) 비서 분배와 검증</b><br><a href="images/pc-2-06.webp"><img src="images/pc-2-06.webp" alt="브라우저 화면: 비서 분배와 검증" width="100%"></a><br><sub>· 부른 비서의 답을 하나씩 검사한 결과입니다<br>· 문제가 있었는지, 답을 다시 만들었는지, 자동으로 몇 건을 고쳤는지 나옵니다</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>(7) 상담 질문 만들기</b><br><a href="images/pc-2-07.webp"><img src="images/pc-2-07.webp" alt="브라우저 화면: 상담 질문 만들기" width="100%"></a><br><sub>· 주민센터나 은행에 가서 물어볼 질문을 대신 만들어 줍니다<br>· 질문을 더 만들거나 문서 파일로 저장합니다</sub></td>
-<td width="50%" valign="top"><b>(8) 지난 답변 비교</b><br><a href="images/pc-2-08.webp"><img src="images/pc-2-08.webp" alt="브라우저 화면: 지난 답변 비교" width="100%"></a><br><sub>· 예전에 비슷한 질문을 했다면 그때와 무엇이 달라졌는지 알려 줍니다<br>· 이 예시는 달라진 점이 없는 경우입니다</sub></td>
+<td width="50%" valign="top"><b>(7) 통합 답변</b><br><a href="images/pc-2-07.webp"><img src="images/pc-2-07.webp" alt="브라우저 화면: 통합 답변" width="100%"></a><br><sub>· 비서 두 명의 답을 한 화면에 모읍니다<br>· 중요한 내용은 색 상자에 짧게 정리하고 확인한 곳의 링크를 붙입니다<br>· '상세 내용 확인하기'를 누르면 자세한 답이 열립니다</sub></td>
+<td width="50%" valign="top"><b>(8) 상담 질문 만들기</b><br><a href="images/pc-2-08.webp"><img src="images/pc-2-08.webp" alt="브라우저 화면: 상담 질문 만들기" width="100%"></a><br><sub>· 주민센터나 은행에 가서 물어볼 질문을 대신 만들어 줍니다<br>· 질문을 더 만들거나 문서 파일로 저장합니다</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>(9) 지난 답변 비교</b><br><a href="images/pc-2-09.webp"><img src="images/pc-2-09.webp" alt="브라우저 화면: 지난 답변 비교" width="100%"></a><br><sub>· 예전에 비슷한 질문을 했다면 그때와 무엇이 달라졌는지 알려 줍니다<br>· 이 예시는 달라진 점이 없는 경우입니다</sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -1763,7 +1768,7 @@
 <td width="50%" valign="top"><b>(4) 맞춤 정책: 질문 생성</b><br><a href="images/pc-3-04.webp"><img src="images/pc-3-04.webp" alt="브라우저 화면: 맞춤 정책: 질문 생성" width="100%"></a><br><sub>· 신청하기 전에 담당 기관에 확인할 질문을 만들어 줍니다</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>(5) 맞춤 정책: 정책 변경 내용</b><br><a href="images/pc-3-05.webp"><img src="images/pc-3-05.webp" alt="브라우저 화면: 맞춤 정책: 정책 변경 내용" width="100%"></a><br><sub>· 저장해 둔 정책 문서와 오늘 문서를 비교해 바뀐 곳을 찾습니다<br>· 정책마다 한 줄로 결과와 확인한 날을 보여 주고, 누르면 비교 내용이 열립니다</sub></td>
+<td width="50%" valign="top"><b>(5) 맞춤 정책: 변경 내용</b><br><a href="images/pc-3-05.webp"><img src="images/pc-3-05.webp" alt="브라우저 화면: 맞춤 정책: 변경 내용" width="100%"></a><br><sub>· 저장해 둔 정책 문서와 오늘 문서를 비교해 바뀐 곳을 찾습니다<br>· 정책마다 한 줄로 결과, 이전 확인 날짜, 마지막 확인 날짜를 보여 주고, 누르면 비교 내용이 열립니다<br>· '컬럼명' 옆의 '?'를 누르면 칸마다 무슨 뜻인지 알려 줍니다</sub></td>
 <td width="50%" valign="top"><b>(6) 생활 정보·민원 답변</b><br><a href="images/pc-3-06.webp"><img src="images/pc-3-06.webp" alt="브라우저 화면: 생활 정보·민원 답변" width="100%"></a><br><sub>· 목차에서 고르지 않고, 같은 질문창에 물으면 이 모양으로 답합니다<br>· 예시 질문은 '혼인신고에 필요한 서류가 뭐야?'입니다<br>· 신고 기한, 수수료, 온라인 신청 여부를 한눈에 보여 줍니다<br>· 절차와 필요한 서류를 순서대로 안내합니다</sub></td>
 </tr>
 </table>
@@ -1892,7 +1897,7 @@
 </details>
 
 <details>
-<summary><b>2) 홈과 메인 비서</b> (화면 11장)</summary>
+<summary><b>2) 홈과 메인 비서</b> (화면 12장)</summary>
 <br>
 
 <table>
@@ -1903,16 +1908,16 @@
 <td width="25%" valign="top"><b>(4) 질문 입력</b><br><a href="images/app-2-04.webp"><img src="images/app-2-04.webp" alt="안드로이드 화면: 질문 입력" width="100%"></a><br><sub>궁금한 것을 적습니다</sub></td>
 </tr>
 <tr>
-<td width="25%" valign="top"><b>(5) 한 줄 진행 안내</b><br><a href="images/app-2-05.webp"><img src="images/app-2-05.webp" alt="안드로이드 화면: 한 줄 진행 안내" width="100%"></a><br><sub>찾는 동안 지금 하는 일을 한 줄로 알려 줍니다</sub></td>
-<td width="25%" valign="top"><b>(6) 실시간 사용 이력</b><br><a href="images/app-2-06.webp"><img src="images/app-2-06.webp" alt="안드로이드 화면: 실시간 사용 이력" width="100%"></a><br><sub>접속해서 물어본 내용만 보이고, 로그아웃하면 지워집니다</sub></td>
-<td width="25%" valign="top"><b>(7) 질문 대상 확인</b><br><a href="images/app-2-07.webp"><img src="images/app-2-07.webp" alt="안드로이드 화면: 질문 대상 확인" width="100%"></a><br><sub>누구에 관한 질문인지 확인합니다</sub></td>
-<td width="25%" valign="top"><b>(8) 비서 분배와 검증</b><br><a href="images/app-2-08.webp"><img src="images/app-2-08.webp" alt="안드로이드 화면: 비서 분배와 검증" width="100%"></a><br><sub>답을 검사한 결과를 봅니다</sub></td>
+<td width="25%" valign="top"><b>(5) 담당 비서 찾기</b><br><a href="images/app-2-05.webp"><img src="images/app-2-05.webp" alt="안드로이드 화면: 담당 비서 찾기" width="100%"></a><br><sub>질문을 잘못 적었으면 '정지하기'를 눌러 고칩니다</sub></td>
+<td width="25%" valign="top"><b>(6) 항목 먼저 보여 주기</b><br><a href="images/app-2-06.webp"><img src="images/app-2-06.webp" alt="안드로이드 화면: 항목 먼저 보여 주기" width="100%"></a><br><sub>담당 비서의 화면에서 항목 이름과 지금 하는 일을 봅니다</sub></td>
+<td width="25%" valign="top"><b>(7) 실시간 사용 이력</b><br><a href="images/app-2-07.webp"><img src="images/app-2-07.webp" alt="안드로이드 화면: 실시간 사용 이력" width="100%"></a><br><sub>접속해서 물어본 내용만 보이고, 로그아웃하면 지워집니다</sub></td>
+<td width="25%" valign="top"><b>(8) 질문 대상 확인</b><br><a href="images/app-2-08.webp"><img src="images/app-2-08.webp" alt="안드로이드 화면: 질문 대상 확인" width="100%"></a><br><sub>누구에 관한 질문인지 확인합니다</sub></td>
 </tr>
 <tr>
-<td width="25%" valign="top"><b>(9) 통합 답변</b><br><a href="images/app-2-09.webp"><img src="images/app-2-09.webp" alt="안드로이드 화면: 통합 답변" width="100%"></a><br><sub>비서 두 명의 답을 모아 봅니다</sub></td>
-<td width="25%" valign="top"><b>(10) 상세 내용</b><br><a href="images/app-2-10.webp"><img src="images/app-2-10.webp" alt="안드로이드 화면: 상세 내용" width="100%"></a><br><sub>'상세 내용 확인하기'를 누르면 담당 비서의 답으로 갑니다</sub></td>
-<td width="25%" valign="top"><b>(11) 상담 질문 만들기</b><br><a href="images/app-2-11.webp"><img src="images/app-2-11.webp" alt="안드로이드 화면: 상담 질문 만들기" width="100%"></a><br><sub>기관에 물어볼 질문을 저장합니다</sub></td>
-<td width="25%"></td>
+<td width="25%" valign="top"><b>(9) 비서 분배와 검증</b><br><a href="images/app-2-09.webp"><img src="images/app-2-09.webp" alt="안드로이드 화면: 비서 분배와 검증" width="100%"></a><br><sub>답을 검사한 결과를 봅니다</sub></td>
+<td width="25%" valign="top"><b>(10) 통합 답변</b><br><a href="images/app-2-10.webp"><img src="images/app-2-10.webp" alt="안드로이드 화면: 통합 답변" width="100%"></a><br><sub>비서 두 명의 답을 모아 봅니다</sub></td>
+<td width="25%" valign="top"><b>(11) 상세 내용</b><br><a href="images/app-2-11.webp"><img src="images/app-2-11.webp" alt="안드로이드 화면: 상세 내용" width="100%"></a><br><sub>'상세 내용 확인하기'를 누르면 담당 비서의 답으로 갑니다</sub></td>
+<td width="25%" valign="top"><b>(12) 상담 질문 만들기</b><br><a href="images/app-2-12.webp"><img src="images/app-2-12.webp" alt="안드로이드 화면: 상담 질문 만들기" width="100%"></a><br><sub>기관에 물어볼 질문을 저장합니다</sub></td>
 </tr>
 </table>
 
@@ -1932,7 +1937,7 @@
 <tr>
 <td width="25%" valign="top"><b>(5) 정책 매칭</b><br><a href="images/app-3-05.webp"><img src="images/app-3-05.webp" alt="안드로이드 화면: 정책 매칭" width="100%"></a><br><sub>신청 절차와 기관까지 봅니다</sub></td>
 <td width="25%" valign="top"><b>(6) 질문 생성</b><br><a href="images/app-3-06.webp"><img src="images/app-3-06.webp" alt="안드로이드 화면: 질문 생성" width="100%"></a><br><sub>기관에 확인할 질문을 만듭니다</sub></td>
-<td width="25%" valign="top"><b>(7) 정책 변경 내용</b><br><a href="images/app-3-07.webp"><img src="images/app-3-07.webp" alt="안드로이드 화면: 정책 변경 내용" width="100%"></a><br><sub>한 줄 표를 옆으로 밀며 봅니다</sub></td>
+<td width="25%" valign="top"><b>(7) 변경 내용</b><br><a href="images/app-3-07.webp"><img src="images/app-3-07.webp" alt="안드로이드 화면: 변경 내용" width="100%"></a><br><sub>'컬럼명' 옆의 '?'를 누르면 표의 뜻이 나옵니다</sub></td>
 <td width="25%" valign="top"><b>(8) 생활 정보·민원 답변</b><br><a href="images/app-3-08.webp"><img src="images/app-3-08.webp" alt="안드로이드 화면: 생활 정보·민원 답변" width="100%"></a><br><sub>질문창에 물으면 필요한 서류를 먼저 알려 줍니다</sub></td>
 </tr>
 <tr>
