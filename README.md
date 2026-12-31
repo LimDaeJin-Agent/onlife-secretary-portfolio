@@ -85,7 +85,7 @@
 
 <table>
 <tr><th align="left" width="150">속도</th><td>여행 계획 만드는 시간을 <b>84초에서 약 9초</b>로 줄임</td></tr>
-<tr><th align="left" width="150">안정성</th><td>기능 검사 <b>492개</b> 모두 통과 (2026년 12월 30일)</td></tr>
+<tr><th align="left" width="150">안정성</th><td>기능 검사 <b>540개</b> 모두 통과 (2026년 12월 31일)</td></tr>
 <tr><th align="left" width="150">자료</th><td>법과 규칙 <b>약 3만 개</b>를 찾아볼 수 있음</td></tr>
 </table>
 
@@ -758,6 +758,7 @@
 
 <table>
 <tr><th align="left" width="150">한꺼번에 하기</th><td>여러 비서가 차례를 기다리지 않고 함께 찾습니다</td></tr>
+<tr><th align="left" width="150">기다리지 않고 이어서 하기</th><td>먼저 끝난 비서의 답은 다른 비서를 기다리지 않고 바로 확인하고 정리합니다</td></tr>
 <tr><th align="left" width="150">잠깐 기억하기</th><td>방금 찾은 내용은 기억해 두었다가 다시 씁니다</td></tr>
 <tr><th align="left" width="150">항목 먼저 보여 주기</th><td>담당 비서를 찾으면 그 비서의 화면으로 바로 넘어가 항목 이름부터 보여 주고, 지금 하는 일을 한 줄로 알려 줍니다</td></tr>
 <tr><th align="left" width="150">언제든 멈추기</th><td>질문을 잘못 적었으면 '정지하기'를 눌러 고친 뒤 다시 묻습니다</td></tr>
@@ -778,19 +779,20 @@
 고칠 때마다 다른 곳이 고장 나지 않았는지 컴퓨터가 저절로 검사하게 했고, 저도 직접 질문해 보며 답이 맞는지 확인했습니다.
 
 <table>
-<tr><th align="left" width="150">기능 검사</th><td>검사 <b>492개</b>를 모두 통과했습니다</td></tr>
+<tr><th align="left" width="150">기능 검사</th><td>검사 <b>540개</b>를 모두 통과했습니다</td></tr>
 <tr><th align="left" width="150">개인정보 가리기</th><td>연습용 계약서 12개에 있는 개인정보 <b>32곳을 모두</b> 가렸습니다</td></tr>
 <tr><th align="left" width="150">청소년 보호</th><td>질문 30개로 시험해서, 막을 것은 막고 답할 것은 답하는지 <b>모두 맞혔습니다</b></td></tr>
 </table>
 
-<sub>2026년 12월 30일에 검사한 결과입니다. 연습용 문제로 잰 것이라 실제로 쓸 때는 다를 수 있습니다.</sub>
+<sub>기능 검사는 2026년 12월 31일, 나머지는 12월 30일에 검사한 결과입니다. 연습용 문제로 잰 것이라 실제로 쓸 때는 다를 수 있습니다.</sub>
 
 ### 5) 개선 전과 후 비교
 
 <table>
 <tr><th align="left">무엇이</th><th align="left">고치기 전</th><th align="left">고친 뒤</th></tr>
 <tr><th align="left">여행 계획 만드는 시간</th><td>84초</td><td>약 9초</td></tr>
-<tr><th align="left">기능 검사 개수</th><td>135개 (12월 셋째 주)</td><td>492개 (12월 30일)</td></tr>
+<tr><th align="left">예금·적금 목록 읽는 시간</th><td>약 7초</td><td>약 2초</td></tr>
+<tr><th align="left">기능 검사 개수</th><td>135개 (12월 셋째 주)</td><td>540개 (12월 31일)</td></tr>
 </table>
 
 <sub>시간은 제 컴퓨터에서 잰 값입니다. 인터넷 상태에 따라 달라질 수 있습니다.</sub>
@@ -1177,7 +1179,7 @@
 <tr><th align="left" width="32%">이런 일이 생기면</th><th align="left">이렇게 작동합니다</th></tr>
 <tr><th align="left" width="32%">응답이 너무 늦음</th><td>일반 호출은 60초, 검색 연동은 150초가 지나면 끊습니다</td></tr>
 <tr><th align="left" width="32%">오류나 빈 답이 옴</th><td>1초 쉬었다가 1번 더 부릅니다</td></tr>
-<tr><th align="left" width="32%">키가 거부되거나 사용 한도를 넘음</th><td>예비 키를 넣어 두었다면 예비 키로 바꿔 다시 부릅니다</td></tr>
+<tr><th align="left" width="32%">키가 거부되거나 사용 한도를 넘음</th><td>예비 키를 넣어 두었다면 예비 키로 바꿔 다시 부릅니다. 예비 키가 없는데 사용 한도가 찼다면, 1분 동안 AI를 다시 부르지 않고, 공공 자료와 정해 둔 규칙으로 간단히 답합니다. 화면 위에도 그 사실을 알립니다</td></tr>
 <tr><th align="left" width="32%">JSON 앞뒤에 다른 글이 섞임</th><td>JSON 부분만 골라내 다시 읽습니다</td></tr>
 <tr><th align="left" width="32%">답이 도중에 끊김</th><td>끝 표시가 없으면 실패로 보고 처음부터 다시 받습니다</td></tr>
 <tr><th align="left" width="32%">검색 출처가 없음</th><td>뉴스와 유행 정보는 답을 보여 주지 않고, 출처를 확인하지 못했다고 알립니다</td></tr>
@@ -1627,11 +1629,11 @@
 ### 2) 적용 방법
 
 <table>
-<tr><th align="left" width="150">동시 실행</th><td>비서 실행, 검증, 문장 정리, 공공 API 호출을 여러 개 한꺼번에 처리합니다</td></tr>
-<tr><th align="left" width="150">캐시(기억)</th><td>답은 그날 하루, 공공 API 결과는 24시간, 화면용 회원 정보는 60초 동안 기억합니다</td></tr>
+<tr><th align="left" width="150">동시 실행</th><td>비서 실행, 검증, 문장 정리, 공공 API 호출을 여러 개 한꺼번에 처리합니다. 먼저 끝난 비서의 답은 다른 비서를 기다리지 않고 바로 확인하고 정리합니다. 예금과 적금 목록 4,346건도 종류별로 나누어 동시에 읽습니다</td></tr>
+<tr><th align="left" width="150">캐시(기억)</th><td>답은 그날 하루, 공공 API 결과는 24시간, 화면용 회원 정보는 60초 동안 기억합니다. 오래된 예금과 적금 목록은 먼저 보여 주고 뒤에서 새로 읽습니다</td></tr>
 <tr><th align="left" width="150">진행 안내</th><td>비서 찾기, 검색, 정리, 확인 가운데 지금 단계를 한 줄로 보여 줍니다. 답은 화면 뒤에서 찾기 때문에 그동안에도 '정지하기'를 누를 수 있습니다</td></tr>
 <tr><th align="left" width="150">빠른 모델</th><td>가벼운 일을 맡기고, 결과가 이상하면 기본 모델로 다시 합니다</td></tr>
-<tr><th align="left" width="150">중복 없애기</th><td>같은 질문의 AI 안전 검사는 한 번만 하고, 관리자만 쓰는 화면은 열 때만 불러옵니다</td></tr>
+<tr><th align="left" width="150">중복 없애기</th><td>같은 질문의 AI 안전 검사는 한 번만 하고, 둘러보기에서 카드로 보여 주는 답은 AI로 다시 다듬지 않으며, 관리자만 쓰는 화면은 열 때만 불러옵니다</td></tr>
 </table>
 
 ### 3) 예외 처리
@@ -1665,7 +1667,7 @@
 <table><tr>
 <td align="center"><b>코드 고치기</b><br><sub>내 컴퓨터</sub></td>
 <td>→</td>
-<td align="center"><b>자동 검사</b><br><sub>pytest 492개</sub></td>
+<td align="center"><b>자동 검사</b><br><sub>pytest 540개</sub></td>
 <td>→</td>
 <td align="center"><b>GitHub에 올리기</b><br><sub>바뀐 점 기록</sub></td>
 <td>→</td>
@@ -1681,7 +1683,7 @@
 ### 2) 적용 방법
 
 <table>
-<tr><th align="left" width="150">기능 검사</th><td>pytest로 492개를 검사합니다. 시험용 AI와 저장소로 바꿔 끼워 같은 조건에서 확인합니다</td></tr>
+<tr><th align="left" width="150">기능 검사</th><td>pytest로 540개를 검사합니다. 시험용 AI와 저장소로 바꿔 끼워 같은 조건에서 확인합니다</td></tr>
 <tr><th align="left" width="150">검색 품질</th><td>정답을 아는 질문 묶음으로, 맞는 문서를 몇 번째에 찾는지(MRR) 잽니다</td></tr>
 <tr><th align="left" width="150">속도 비교</th><td>캐시와 빠른 모델 같은 기능을 하나씩 끄고 켜며 차이를 비교합니다</td></tr>
 <tr><th align="left" width="150">사용 기록</th><td>단계별 시간과 AI 사용량만 남기고, 질문 글은 저장하지 않습니다</td></tr>
@@ -1878,7 +1880,7 @@
 </details>
 
 <details>
-<summary><b>7) 공통 화면</b> (화면 4장)</summary>
+<summary><b>7) 공통 화면</b> (화면 5장)</summary>
 <br>
 
 <table>
@@ -1889,6 +1891,10 @@
 <tr>
 <td width="50%" valign="top"><b>(3) 회원·가족 설정</b><br><a href="images/pc-7-03.webp"><img src="images/pc-7-03.webp" alt="브라우저 화면: 회원·가족 설정" width="100%"></a><br><sub>· 가족의 생년월, 성별, 소득과 집 주소를 적습니다. 이름은 저장하지 않습니다<br>· 적어 둔 정보로 정책 자격을 판단합니다<br>· 비밀번호를 바꾸거나 계정을 지울 수 있습니다</sub></td>
 <td width="50%" valign="top"><b>(4) 나이 제한 안내</b><br><a href="images/pc-7-04.webp"><img src="images/pc-7-04.webp" alt="브라우저 화면: 나이 제한 안내" width="100%"></a><br><sub>· 비회원이 술에 관해 물어본 경우입니다<br>· 나이를 확인할 수 없으면 답하지 않고 이유를 알려 줍니다</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>(5) AI 사용 한도 안내</b><br><a href="images/pc-7-05.webp"><img src="images/pc-7-05.webp" alt="브라우저 화면: AI 사용 한도 안내" width="100%"></a><br><sub>· AI를 쓸 수 있는 한도가 다 찼을 때의 화면입니다<br>· 멈추지 않고, 공공 자료와 정해 둔 규칙으로 간단히 답합니다</sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -2061,7 +2067,7 @@
 </details>
 
 <details>
-<summary><b>7) 공통과 앱 전용</b> (화면 7장)</summary>
+<summary><b>7) 공통과 앱 전용</b> (화면 8장)</summary>
 <br>
 
 <table>
@@ -2075,7 +2081,7 @@
 <td width="25%" valign="top"><b>(5) 나이 제한 안내</b><br><a href="images/app-7-05.webp"><img src="images/app-7-05.webp" alt="안드로이드 화면: 나이 제한 안내" width="100%"></a><br><sub>나이를 모르면 답을 제한합니다</sub></td>
 <td width="25%" valign="top"><b>(6) 닫기 확인</b><br><a href="images/app-7-06.webp"><img src="images/app-7-06.webp" alt="안드로이드 화면: 닫기 확인" width="100%"></a><br><sub>뒤로 가기를 누르면 열린 메뉴가 먼저 닫히고, 한 번 더 누르면 닫을지 물어봅니다</sub></td>
 <td width="25%" valign="top"><b>(7) 인터넷 끊김</b><br><a href="images/app-7-07.webp"><img src="images/app-7-07.webp" alt="안드로이드 화면: 인터넷 끊김" width="100%"></a><br><sub>연결을 확인하라고 알려 줍니다</sub></td>
-<td width="25%"></td>
+<td width="25%" valign="top"><b>(8) AI 사용 한도 안내</b><br><a href="images/app-7-08.webp"><img src="images/app-7-08.webp" alt="안드로이드 화면: AI 사용 한도 안내" width="100%"></a><br><sub>한도가 차면 공공 자료와 규칙으로 간단히 답합니다</sub></td>
 </tr>
 </table>
 
